@@ -42,7 +42,7 @@ It was developed as part of the **Agentic AI course (Assignment 2)** at **FASTâ€
 
 The system follows a modular agentic pipeline combining planning, retrieval, policy enforcement, memory, and synthesis.
 
-![Agentic RAG Architecture](architecture.png)
+
 
 **Core Flow:**
 1. CLI / Chat Input  
